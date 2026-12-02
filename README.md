@@ -12,6 +12,7 @@ A Julia package for processing determinantal quantum Monte Carlo (DQMC) simulati
 - Multi-parameter analysis across different parameter configurations
 - Structure factor calculations for AFM/CDW scans
 - Correlation ratio analysis for phase transitions and critical behavior
+- Correlated Gaussian resampling, delta-method error propagation and frozen-precision GLS extrapolation (for window-joint bootstraps)
 - Smart directory parsing for parameterized job folders
 - High-performance precompilation with custom sysimages
 

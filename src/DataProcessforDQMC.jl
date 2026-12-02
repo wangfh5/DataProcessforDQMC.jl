@@ -24,6 +24,7 @@ export compile, @Algorithm_str, Algorithm
 
 # Basis statistical functions
 include("statistics.jl")
+include("resampling.jl")
 
 # Data processing utilities
 include("data-processing/bin-file-operations-basic.jl")
